@@ -1,0 +1,24 @@
+{
+  "name": "gmc-mongodb-crud",
+  "version": "1.0.0",
+  "description": "MongoDB CRUD operations on the contact database and contactlist collection.",
+  "main": "run.js",
+  "scripts": {
+    "start": "node run.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/mdinacer/gmc-mongodb-crud.git"
+  },
+  "keywords": [],
+  "author": "Mohammedi Abdenasser",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/mdinacer/gmc-mongodb-crud/issues"
+  },
+  "homepage": "https://github.com/mdinacer/gmc-mongodb-crud#readme",
+  "dependencies": {
+    "mongodb": "^7.9.1"
+  }
+}
